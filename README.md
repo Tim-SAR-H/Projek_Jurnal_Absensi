@@ -10,10 +10,10 @@
 
 | No | NIM | Nama Mahasiswa | Peran |
 |---|---|---|---|
-| 1 | 2411500011 | Sandi Kurniawan | `main.dart`, `models/`, identitas aplikasi (`com.teamsarh.jurnalabsensi`), ikon, signing, build APK release, `models_test.dart` |
-| 2 | 2411500014 | Hafizh Risqullah Iskandarsyah | `providers/` (`AuthProvider`, `JournalProvider`, `ApiProvider`, `ViewState`), sesi pertemuan client-side, anti-duplikat per sesi, `providers_test.dart` |
-| 3 | 2411500005 | Rezaldi Pratama | `screens/`, `widgets/`, animasi Explicit (`SplashScreen`) & Hero (`UserListScreen` ke `UserDetailScreen`), widget test |
-| 4 | 2411500039 | Anugrah Akbar | `services/`, `theme/`, Platform Channel Kotlin (`MainActivity.kt` & `native_service.dart`), `native_service_test.dart` |
+| 1 | 2411500011 | Sandi Kurniawan | `lib/main.dart`, `lib/firebase_options.dart`, folder `lib/widgets/`, identitas aplikasi & build APK release |
+| 2 | 2411500005 | Rezaldi Pratama | Folder `lib/screens/` (animasi Explicit Splash & Hero), folder `test/` (`flutter test`), demo aplikasi |
+| 3 | 2411500014 | Hafizh Risqullah Iskandarsyah | Folder `lib/models/` dan folder `lib/providers/` (`AuthProvider`, `JournalProvider`, `ApiProvider`, `ViewState`) |
+| 4 | 2411500039 | Anugrah Akbar | Folder `lib/services/`, folder `lib/theme/`, dan `MainActivity.kt` (Platform Channel Kotlin) |
 
 ---
 
