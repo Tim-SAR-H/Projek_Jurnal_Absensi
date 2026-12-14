@@ -10,10 +10,10 @@
 
 | No | NIM | Nama Mahasiswa | Peran |
 |---|---|---|---|
-| 1 | 2411500011 | Sandi Kurniawan | `lib/main.dart`, `lib/firebase_options.dart`, folder `lib/widgets/` |
-| 2 | 2411500014 | Hafizh Risqullah Iskandarsyah | Folder `lib/models/` dan folder `lib/providers/` (`AuthProvider`, `JournalProvider`, `ApiProvider`, `ViewState`) |
-| 3 | 2411500039 | Anugrah Akbar | Folder `lib/services/`, folder `lib/theme/`, dan `MainActivity.kt` (Platform Channel Kotlin) |
-| 4 | 2411500005 | Rezaldi Pratama | Folder `lib/screens/` (animasi Explicit Splash & Hero), folder `test/` (`flutter test`), identitas aplikasi & build APK release, demo aplikasi |
+| 1 | 2411500005 | Rezaldi Pratama | Folder `lib/screens/` (animasi Explicit Splash & Hero), folder `test/` (`flutter test`), identitas aplikasi & build APK release, demo aplikasi |
+| 2 | 2411500011 | Sandi Kurniawan | `lib/main.dart`, `lib/firebase_options.dart`, folder `lib/widgets/` |
+| 3 | 2411500014 | Hafizh Risqullah Iskandarsyah | Folder `lib/models/` dan folder `lib/providers/` (`AuthProvider`, `JournalProvider`, `ApiProvider`, `ViewState`) |
+| 4 | 2411500039 | Anugrah Akbar | Folder `lib/services/`, folder `lib/theme/`, dan `MainActivity.kt` (Platform Channel Kotlin) |
 
 ---
 
